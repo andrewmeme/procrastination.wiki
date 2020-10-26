@@ -31,12 +31,17 @@ After this, we would begin work on our final prototype, which would be used for 
 
 Experience prototyping was performed to gain better insight into how the different areas of the prototype would influence users and their progress with informal learning. This was done through a rough re-enactment of the system on a discord server, where users would do quick drawings (ideally daily) and critique/advise the other participants on ways to improve, as well as a manually updated learning map, gaining land through “upvoted” critiques and posts. For the purposes of this "experiment", drawing was the chosen skill as an easier skill to emulate than a sound based or physical activity. 
 The activity lasted 4 days and at the end of it, some participants were interviewed on different areas of the activity. Ideally, we would have ran the activity for longer to gain better data, but due to time constraints it would only last 4 days. Despite this constraint, the data we collected still provided some very helpful insights. 
+
 One of the key things we wanted to test was the learning map, the usefulness of it and the logistics behind it, as it was an original component and not something that could be researched. To test the logistics, we would change the map rewarding system midway through, from ______ initially to _______. This would allow us to observe how  
+
 During this activity, we were able to make some great observations on how the users worked as a community. One of the most interesting ones was one particular member “momomeep”, who would end the activity with the largest land share by far. 
+
 IMG of discord
 IMG of one users page
 IMG of maps 
+
 As for the interviews, the key insights we gained from them were ______ (refer to page for raw data). 
+
 Overall, this activity was able to reinforce our research and hypothesises (on the design areas that could not be researched on). 
 
 
