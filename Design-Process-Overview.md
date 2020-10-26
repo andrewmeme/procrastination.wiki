@@ -42,7 +42,7 @@ One of the key things we wanted to test was the learning map, the usefulness of 
 
 During this activity, we were able to make some great observations on how the users worked as a community. One of the most interesting ones was one particular member “momomeep”, who would end the activity with the largest land share by far. 
 
-IMG of discord
+![The Doodle Club](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/TDC.PNG)
 IMG of one users page
 IMG of maps 
 
