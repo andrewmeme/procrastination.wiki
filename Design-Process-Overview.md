@@ -4,6 +4,7 @@ The overall design process began with domain research and using this to form des
 
 ## Concept
 We used these design opportunities to then design our concept, this would be creating communities of like-interest users through a website application. On this website, users will upload journal posts on their progress, learning process and difficulties on the skill they are learning and receive feedback on how they could overcome or improve. In addition to this, users would “fight” for land on a “learning map”, gaining land through uploading journals and receiving feedback.
+
 We decided on these as they fit well with the design opportunities (motivation – journal/progress tracking, guidance – feedback and community, map – gamification/motivation).
 
 
@@ -19,11 +20,16 @@ After we had an idea of what kind of system we were making and the features that
 This flow diagram was developed to give us a rough idea on the pages we needed and the way we wanted to display our system. After this, low fidelity paper prototyping was done, due to the constraints presented with COVID-19, we ended up doing this on miro, showing the pictures off and guiding our participants through the process.
 ### Paper prototyping
 
-After an initial design process to design the site’s layout, a slightly higher fidelity version of the prototype was created and was the one we used to conduct our initial prototyping. The goal of this prototyping phase was to firstly, testing user
+After an initial design process to design the site’s layout, a slightly higher fidelity version of the prototype was created and was the one we used to conduct our initial prototyping. The goal of this prototyping phase was to firstly, testing the user interface 
+
 Img 1 – papers
+
 Img 2 – higher fidel
+
 The results of our prototyping showcased quite a few things (refer to page), but the key points that were stated were (Key points about interface)_. The users also (Points on new features, product goodness). 
+
 In between this, we also had our first stand up with the tutors which brought the new learner experience and the possible difficulties with demotivation from the land system, with their inexperience hindering them from contributing to the discussions and giving advice. We intend to counteract this issue through  
+
  but will not be something that can be noticed on the prototype, as it was more of a logistical, backend thing to think about.
 After this, we would begin work on our final prototype, which would be used for the product showcase, this prototype would mostly follow the layout of the
 
