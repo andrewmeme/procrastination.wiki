@@ -44,7 +44,14 @@ During this activity, we were able to make some great observations on how the us
 
 ![The Doodle Club](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/TDC.PNG)
 IMG of one users page
-IMG of maps 
+IMGS of maps
+
+* Ancient Meme - Red
+* Andy V - Green
+* Momomeep - Pink
+* PixieBubbles - Purple
+* Xiii - Blue
+* Master piece - Orange
 
 As for the interviews, the key insights we gained from them were ______ (refer to page for raw data). 
 
