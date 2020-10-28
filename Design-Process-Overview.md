@@ -8,10 +8,6 @@ We used these design opportunities to then design our concept, this would be cre
 We decided on these as they fit well with the design opportunities (motivation – journal/progress tracking, guidance – feedback and community, map – gamification/motivation).
 
 
-### Location framework
-We used the location framework to ____________. 
-The location framework that we 
-
 ## Prototyping
 After we had an idea of what kind of system we were making and the features that the system would have, we were to begin prototyping, which began with creating a flow diagram shown below. 
 
@@ -36,6 +32,23 @@ Higher Fidelity Paper Prototype
 The results of our prototyping showcased quite a few things ([Paper prototype evaluation](https://docs.google.com/document/d/1-wbXnr53BZ6dS5IcIk2FvwR9W2evXq7ScoNuf9jp6bU/edit?usp=sharing)), but the key points that were stated showed that there were some navigation issues (difficulties finding certain pages, missing bits on some pages) and clarity issues (top bar icons). The users also made some comments on the features, where the users felt the journaling system was sensible and should be good as a motivator and community building, however also a bit of confusion surrounding the map (leading to our experience prototyping). 
 
 After this, we would begin work on our final prototype, which would be used for the product showcase, this prototype would mostly follow the layout of the higher fidlelity prototype, however, only the pages key to the expereince would be produced (which we decided in a discussion) and some key changes based on the feedback recieved.
+
+### Location framework
+We used the location framework to ensure that the prototype would do the best it can to replicate the experience that we want to give.
+The location framework that was used was by Lorna Macdonald.
+
+As a website application, the location of use of the product is flexible and can be dictated by the user.
+
+Motivation - The user will want to use it to find communities and to improve at their skills.
+
+Inspiration - Stackoverflow, skillshare, youtube,
+
+Site - Website application, can be deployed anywhere, with the lmitation of the internet 
+
+People - primarlly university students
+
+Resources - programming expereince, coding softwares
+
 
 ### Experience prototyping
 
