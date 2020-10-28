@@ -33,7 +33,7 @@ Higher Fidelity Paper Prototype
 
 ![Higher Fidelity Paper Prototype](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Paper%20Prototyping%20v2.PNG)
 
-The results of our prototyping showcased quite a few things (refer to page), but the key points that were stated were _(Key points about interface)_. The users also (Points on new features, product goodness). 
+The results of our prototyping showcased quite a few things ([Paper prototype evaluation](https://docs.google.com/document/d/1-wbXnr53BZ6dS5IcIk2FvwR9W2evXq7ScoNuf9jp6bU/edit?usp=sharing)), but the key points that were stated showed that there were some navigation issues (difficulties finding certain pages, missing bits on some pages) and clarity issues (top bar icons). The users also made some comments on the features, where the users felt the journaling system was sensible and should be good as a motivator and community building, however also a bit of confusion surrounding the map (leading to our experience prototyping). 
 
 After this, we would begin work on our final prototype, which would be used for the product showcase, this prototype would mostly follow the layout of the higher fidlelity prototype, however, only the pages key to the expereince would be produced (which we decided in a discussion) and some key changes based on the feedback recieved.
 
