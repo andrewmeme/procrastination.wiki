@@ -15,7 +15,9 @@ The location framework that we
 ## Prototyping
 After we had an idea of what kind of system we were making and the features that the system would have, we were to begin prototyping, which began with creating a flow diagram shown below. 
 
-<IMG>
+![Flow Diagram](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Flow%20Diagram.png)
+
+**Flow Diagram**
 
 This flow diagram was developed to give us a rough idea on the pages we needed and the way we wanted to display our system. After this, low fidelity paper prototyping was done, due to the constraints presented with COVID-19, we ended up doing this on miro, showing the pictures off and guiding our participants through the process.
 
@@ -23,13 +25,17 @@ This flow diagram was developed to give us a rough idea on the pages we needed a
 
 After an initial design process to design the site’s layout, a slightly higher fidelity version of the prototype was created and was the one we used to conduct our initial prototyping. The goal of this prototyping phase was to firstly, testing the user interface 
 
-Img 1 – papers
+![Paper Prototyping](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Paper%20Prototyping.PNG)
 
-Img 2 – higher fidel
+Paper Prototyping
+
+![Higher Fidelity Paper Prototype](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Paper%20Prototyping%20v2.PNG)
+
+Higher Fidelity Paper Prototype
 
 The results of our prototyping showcased quite a few things (refer to page), but the key points that were stated were (Key points about interface)_. The users also (Points on new features, product goodness). 
 
-After this, we would begin work on our final prototype, which would be used for the product showcase, this prototype would mostly follow the layout of the higher fidlelity prototype, however, only the pages key to the expereince would be produced (which was decided in a discussion) and some key changes based on the feedback recieved.
+After this, we would begin work on our final prototype, which would be used for the product showcase, this prototype would mostly follow the layout of the higher fidlelity prototype, however, only the pages key to the expereince would be produced (which we decided in a discussion) and some key changes based on the feedback recieved.
 
 ### Experience prototyping
 
@@ -50,6 +56,7 @@ User 2
 ![User 3](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%203%20p1.PNG)
 
 User 3
+
 One of the key things we wanted to test was the learning map, the usefulness of it and the logistics behind it, as it was an original component and not something that could be researched. To test the logistics, we would change the map rewarding system midway through, from ______ initially to _______. This would allow us to observe how users would use the system, see which they prefer and so we could end up with a system that would allow users to learn the best and keep them motivated to continue learning their skill and use the system.
 
 It was found that (system A and B inisights and verdict). 
