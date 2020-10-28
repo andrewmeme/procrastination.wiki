@@ -39,16 +39,20 @@ Experience prototyping was performed to gain better insight into how the differe
 
 The activity lasted 4 days and at the end of it, some participants were interviewed on different areas of the activity. Ideally, we would have ran the activity for longer to gain better data, but due to time constraints it would only last 4 days. Despite this constraint, the data we collected still provided some very helpful insights. 
 
-IMG of one users page
+![User 1](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%201%20p1.PNG)
 
+User 1
+
+![User 2](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%202%20p1.PNG)
+
+User 2
+
+![User 3](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%203%20p1.PNG)
+
+User 3
 One of the key things we wanted to test was the learning map, the usefulness of it and the logistics behind it, as it was an original component and not something that could be researched. To test the logistics, we would change the map rewarding system midway through, from ______ initially to _______. This would allow us to observe how users would use the system, see which they prefer and so we could end up with a system that would allow users to learn the best and keep them motivated to continue learning their skill and use the system.
 
 It was found that (system A and B inisights and verdict). 
-
-During this activity, we were able to make some great observations on how the users worked as a community. One of the most interesting ones was one particular member “momomeep”, who would end the activity with the largest land share by far, through active participation and feedback._interview thing from her_, which helps prove the usefulness of the learning map. However, as she was an experienced artist, she was more knowledgeable to 
-
-In addition to this, the interviews also provided insights on ______ (raw interview data link). 
-
 
 * Ancient Meme - Red
 * Andy V - Green
@@ -56,17 +60,27 @@ In addition to this, the interviews also provided insights on ______ (raw interv
 * PixieBubbles - Purple
 * Xiii - Blue
 * Master piece - Orange
-![Map Day 1](![](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png))
+
+![Map Day 1](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png)
+
 Map Day 1
 
-![Map Day 1](![](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png))
+![Map Day 2](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_2.png)
+
 Map Day 2
 
-![Map Day 1](![](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png))
+![Map Day 3](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_3.png)
+
 Map Day 3
 
-![Map Day 1](![](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png))
-Map Day 4
+![Map Day 4](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_4.png)
+
+Map Day 4 
+
+During this activity, we were able to make some great observations on how the users worked as a community. One of the most interesting ones was one particular member “momomeep”, who would end the activity with the largest land share by far, through active participation and feedback._interview thing from her_, which helps prove the usefulness of the learning map. However, as she was an experienced artist, she was more knowledgeable to 
+
+In addition to this, the interviews also provided insights on ______ (raw interview data link). 
+
 
 Overall, this activity was able to reinforce our research and hypothesises (on the design areas that could not be researched on). 
 
