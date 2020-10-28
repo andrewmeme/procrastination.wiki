@@ -55,120 +55,195 @@ This design opportunity provides a few areas to look into from a social standpoi
 
 
 ### Appendix B - Interview 1 - Chen-An’s full interview
-Interview Transcript 1
+**Interview Transcript 1**
+
 Andrew (referred as A): This interview is about your informal learning, it’s something you learn outside of university courses. It might be what you want to do or your personal goals. The first question would be what kind of skill or knowledge you are learning beside uni courses, like strictly besides.
+
 Interviewee (referred as I): Um languages, I’m learning French, Japanese and as well as learning instruments like guitar and keyboard.
 A: Now, How do you think these things are different when you are learning? Do you feel like there is a difference between learning languages and when you are learning the guitar?
+
 I: I think they are pretty similar. The idea of learning in general, I feel like a person can’t make you learn something really. You have to do the learning parts yourself. They would be able to guide you and set goals. The reason uni works really well is specifying goals. It’s been tailored through experience and through time and time again, you know. Constructing it for different students, getting feedback and doing again. It’s just the goal that they set for you, and then you have to work on your own, you know what I mean? So I feel like informal learning isn’t different from uni if you can put the goal yourself or have some guidance from someone.
+
 A: Ok, so what you are saying is they are actually not that different? And uni is basically more structured…
+
 I: More guidance.
+
 A: Compare to informal learning, how would you feel about that?
+
 I: I feel like you can do it, it’s just you need the motivation.
+
 A: True, now for the second question. What motivates you to learn? Like the skills that you mentioned, so for example, your language and guitar.
+
 I: Languages, I feel like if I learn more languages, I can open more paths to stuff to myself. So for example you know French, I would be able to hold deep conversation with all the French speakers if you know what I mean. It also increases the prospect of you getting work in French speaking countries. I just feel like language learning is huge.
+
 A: Yeah, so you would say in terms of language learning…
+
 I: It broadens your views and prospects.
+
 A: Views and prospects, what do you mean view?
+
 I: So for example, if you are walking on the street and someone is speaking French. You just hear noise. You don’t know what is going on. You gain more awareness. Your observation skill kind of increases and you have more knowledge to relate to. That’s why I feel about languages as well. It’s just you always have more options, even with movies and TV shows. Say I ran out of movies and TV shows. I can now just switch up the channel and watch French movie or TV shows, and that’s what I mean by prospects and your possibility increases and options open up.
+
 A: As for guitar and keyboard?
+
 I: I feel like it is just a way to express yourself. That’s all there is to it really. Unless you want to be a professional guitarist or stuff. The only thing about music is that yeah it feels good to play.
+
 A: So when you say express yourself, what exactly do you mean by that?
+
 I: What I am saying is exactly like what you feel when you play video games. Why do you play videogames? What does it do to you? Nothing, it’s just a form of enjoyment. Also, it’s a form of active relaxation. So passive relaxation would be like watching something like TV shows, you are not using your brain. Whereas active relaxation is you still using your brain but mildly. So relaxing but at the same time your brain hasn’t switched off.
+
 A: I see. Now, how would you allocate your time between these studies and your formal uni studies?
+
 I: Umm, well I do it with all of them combined. I’ll practice for about two to three hours per day. That’s about it, and the rest of it is like Uni is full time right? So from like nine to five. Come back, take a shower, eat and then for two to three hours, watch something and go to bed. So they don’t really… They are like 5% of your day. It’s like gym, it doesn’t matter how hard you work out, it just how consistent you work out. If you literally go to the gym and just lift every day, you are going to get muscles. It requires a lot of motivation.
+
 A: Alright, now can we hear more about your learning experiences for your languages and your instruments? Anything that you have encountered, so from the start until now.
+
 I: I picked these two (languages) because they sound a lot better to me. It comes from trial and error, I try things and if it doesn’t work out. First thing I did was reading books, which I felt a little bit passive. The issue with learning theory and not applying is exactly the same as someone who watch a lot of tennis games without playing tennis. Like yes you can get the information, but as soon as you speak to someone, you’ve never done it before. When you are trying to write and read, you don’t gain enough practice. So, I move to my gamified version of language learning, like Duolingo. There is a lot of applications that gamifies the experience of language learning. What they do is they give you like pages, like here’s the verb today, and maybe 10 sentences where you use in different scenarios as well. This was the most useful way for me to learn language really. Practice orientated learning.
+
 A: Yes, so are you still in the gamified learning?
+
 I: Yes, I’m still using it. So the way they motivate you is by using a streak on your language learning for 100 days in a row. As soon as you stop one day you lose your streak. It kind of just gives you that the more you build up. Let’s say you have a 300 day streak, how likely is it that you are not going to practice today?
+
 A: That is true.
+
 I: Like you build (the streak) too much. They do it on snapchat too you know. It’s useless, it doesn’t do anything. It just gives you that feeling of “holy crap I have a 300 day streak, I guess I can’t stop now.” So yeah that’s what it does, it just gives you a reason to go on. I think that is the most useful way of language learning, or anything form of learning.
+
 A: Yeah that’s helpful.
+
 I: So it’s like I teach you a move in tennis, and tell you “hey try it now”.
+
 A: Ok, how about like guitar?
+
 I: Uh guitar, well I don’t have any form of application that I use, but what I do is I learn a cord online, by myself, and start practicing.
+
 A: Wait what is a cord?
+
 I: So a cord is basically what you do with your fingers. You strike a few times, and then you start playing a song with it. So for example, you learn a cord and you add it to your pool of cords. You look for songs with that cord, and the more and more you play, the firmer the grip, the faster the transitioning, things like that.
+
 A: Ok so you start up like that.
+
 I: Yeah, unfortunately I haven’t found an application for a structured way to actually learn guitar. So I am thinking having 4 or 5 lessons where someone is teaching you is preferred, and then you do the learning yourself. It goes back the to the guidance thing.
+
 A: Ok, so for the fifth question. How do you feel about the efficiency of your learning? Are you achieving any of your personal goals or aspirations?
+
 I: I would say I’ve gone half way of what I really want. Especially in instrument, I don’t really think there will be a difference if I have a supervisor. It is completely based on if I consistently learn the guitar and piano. I believe it would be possible to learn a lot. With language learning it is also it has much to do with school. I think at some point you need to get into the environment. When you live in a completely French environment, you are forced to use it. No one else uses English, you have to speak French. When you are here, yes you are learning, but no one has pushed you off the cliff yet.
+
 A: So in a sense, you are saying you can’t reach your goal because of a safety net?
+
 I: Yeah, you can’t achieve greatness without risk.
+
 A: As for personal goal, do you have a concrete goal that you have reached?
+
 I: Well in Japanese, one of my goals is to reach conversational Japanese, and I think I have attained that. I might not be able to speak well, but I can understand what they are saying. In French, I really want to be able to understand my Facebook feed, as my French friends share stuff there as well. Now my end goal is to work in Switzerland, or in Japan as well. I haven’t attained that as my language is not professional as there are technical Japanese I don’t know. As an engineer, you have to understand what a pipe is, or the water flow. So the technical terms. I’m not even there yet. So like I said, informal learning can get you to a really high place for language, like conversational level, but I don’t think you’ll ever pass that. That extra mile will come from practice. In an environment, with proper practice where you have to use these skills.
+
 A: How about your instrument practices?
+
 I: That one, I believe if I wanted to be a professional guitarist or pianist, I would not be able to do it without a teacher.
+
 A: How about your other goals, not like becoming a professional.
+
 I: So you saying, if I achieved any of my goals. I’ve never set like any concrete goals. I do have goals like I want to learn how to play this song, and I have always achieved it. So if I want to learn a particular song, I have never failed. Some songs are more difficult than others, and if you are like “it’s not worth the effort”. Maybe a supervisor will show you an easier path to learn it, but the thing is you can still learn the song by yourself.
+
 A: Alright! Now, have you used any technology to assist you in your learning? And how do you feel about them?
+
 I: Yes, so like I said. The application like Duolingo. For guitar, I have used one, but it is not useful at all.
+
 A: Oh, when I mean technology, it doesn’t just have to be apps. It could be video, blog posts, devices.
+
 I: I’ve used YouTube, like a lot of YouTube videos.
+
 A: So you use YouTube for?
+
 I: Remember the guidance part, for example. You usually just go, what is the easiest way to learn stuff, or the recommended to do. And then, if I want to learn how to play a song, I go and watch “how to play x” and they will teach you how to do it. It’s the same for language learning, say when you learn a new verb and you are like “wait I don’t understand this” or “why is it not like that”. You can YouTube it, and they show you the why and how. So YouTube is my… Yeah 90% YouTube.
+
 A: “Can you explain what you do when you go onto YouTube? Like are you searching for more specific content?”
+
 I: “Yes, you have to know what you are looking for. You can do that by Youtubing something general and you learn something. You go ah I’m looking for that particular bit, and you go looking for something more specific, and more specific until you get what you want. It’s kind of like research, basically.”
+
 A: “Ok, so for the final question. Can you describe any significant issues you have encountered during your learning process? So, something that prevents you from reaching your goal.”
+
 I: “Like any hinderance?”
+
 A: “Yeah hinderance.”
+
 I: “Like I said, at the end of the day, you need to have motivation. Sometimes you forget what motivates you. So for example, it’s the same as everything, gym, studying. Sometimes you are motivated, sometimes you are not. The problem with learning is you use it or lose it, it is easy to forget. It’s not like riding a bike, if I stop learning French for three years, I am going to forget everything I have learned for five years. That is unfortunately how it goes, so you have to keep using and using it, until you reach the turning point. So if you travel to France and live for four or five years, there is no way for you to forget French, no matter how long you stay. You have to keep pushing yourself to the level where you can’t lose anything. So yeah, motivation, that’s the most hindering factor.”
+
 A: “I see.”
+
 I: “The second part is sometimes guidance. Sometimes you reach a point where you are not sure where to go next.”
+
 A: “Losing a sense of direction?”
+
 I: “Loss of guidance, and this impacts motivation. You are like ahh this is too tough, there must be a way that is easier than this, and since you don’t have anyone to consult with, no one to guide you. You get demotivated. You kind of be like ‘well, let me wait until I join a school one day.’”
+
 A: “Ok, when you say you lost your motivation, how do you retrace it?”
+
 I: “I think the thing I do is to write down you goals. When you write down your goals, you never forget them right? So like, that is what I usually do. I am learning this because of that, that, and that.”
+
 A: “How about loss of guidance, because you said in the learning process, you will reach a point where you don’t know what to do. But obviously you must have breakthrough that right?”
+
 I: “You usually have some sort of idea what you want to do next. So what you do is, you can ask someone who did that thing before. I are not the only French learner on the world, there is a lot of people that learn French too. I used to attend language exchange events where you can meet up with people and talk about your learning process. You can get information from them. A lot of people have actually went to school, so you can ask them what did you learn, how did you do. So whenever I lose guidance, I consult with people who have done it before.”
+
 A: “So those are the methods you used to combat your issues.”
+
 I: “Right, I write down my goals, and consult with peer that have experience.”
+
 A: “Alright, that would be the end of our interview. Thank you very much!”
 
 ### Appendix C - Interview 2 - Chen An’s interview 2 key quotes
 
-Contributing to anime community (Motivation):
+**Contributing to anime community (Motivation):**
 “I really like the show, or I really like the character. So I made this.”
-University Workflow:
+**University Workflow:**
 “See this is why it’s just a hobby. Uni comes first. While I absolutely love drawing, I sort of just decided that I will still put my actual studies before that.”
+
 “I’m not good with scheduling or sticking to a schedule. I am in panic mode for uni or I am not.”
-Does not want rigorous learning schedule (Value):
+
+**Does not want rigorous learning schedule (Value):**
 “Because drawing has never been more like a means to an end for me. It’s just something I enjoy doing. I’ve never been strict about trying to learn the skill as fast as possible.”
+
 “To become a professional artist, I’ll have to force myself to do it(practice). I don’t want it to be an obligation. I always wanted it to be a nice fun hobby I can relax while doing.”
-Lacking self-discipline and want to improve:
+
+**Lacking self-discipline and want to improve:**
+
 “In terms of efficiency however, I would say it’s incredibly inefficient for me, because I am not the best with self-discipline. If I have done formal training, I would have improved a million times faster.”
+
 “I have been slowly trying to improve self-discipline. It’s not strictly related to art, it's more with my entire way of living.”
-Joining a club related to the learning subject is beneficial:
+
+**Joining a club related to the learning subject is beneficial:**
+
 “I believe that it would help a lot if you are surrounded by other people who have the same passion, and then there is the weekly and monthly [art] challenges. It can sort of help you if you don’t have the right inspiration.”
 
 Appendix D - Interview 3 - Edwin’s Interview 1 key quotes
 Q1 - Guitar, working out.
+
 Q2 - Motivation - Listening to my favourite songs, makes me want to play the song, I also want to make my own songs. When I watch someone do something very well, I feel I also want to get better at the thing too. 
 
 Q3 - Tried and lost interest - guitar, languages (German) without something to do to keep you motivated like talking to someone in german or playing the guitar for someone, you lose interest. You want other people to be interested in you. 
 
-Loss of focus of goal - I lose focus of my goal all the time, distractions, I definitely lose track of myself sometimes 
+**Loss of focus of goal** - I lose focus of my goal all the time, distractions, I definitely lose track of myself sometimes 
 
-Loss of guidance - got burnt out/plateaued, asking someone better can be would motivate you. It would be good to see them perform their trade. I would love to speak to a real german (for the german skill). 
+**Loss of guidance** - got burnt out/plateaued, asking someone better can be would motivate you. It would be good to see them perform their trade. I would love to speak to a real german (for the german skill). 
 
-Little goals - How it felt, A lot of the time during finals, I'm like I'm gonna work really hard and once I finish my finals, I'll be free for the holidays and I'll feel great and then I finish and it's like okay. It's more of a relief than pleasure.
+**Little goals** - How it felt, A lot of the time during finals, I'm like I'm gonna work really hard and once I finish my finals, I'll be free for the holidays and I'll feel great and then I finish and it's like okay. It's more of a relief than pleasure.
 
-Finding time - A lot of free time, despite the claim of free time, I spent too much time watching videos on youtube/playing games.
+**Finding time** - A lot of free time, despite the claim of free time, I spent too much time watching videos on youtube/playing games.
 
-Learning experience - I am a decent learner, I like to learn things on my own, self-taught guitar, languages, and gym. I like learning by myself, but when I finish my goal, I would love to tell my friends what I learnt,  like to share with friends and peers.
+**Learning experience** - I am a decent learner, I like to learn things on my own, self-taught guitar, languages, and gym. I like learning by myself, but when I finish my goal, I would love to tell my friends what I learnt,  like to share with friends and peers.
 Learning can be efficient but get distracted.
 
-Technology - duolingo, Jefit, yousician apps. 
-Features - going at your own pace, streaks, run your own shows, guides you through, 
-Streaks - rush of dopamine, you feel you are doing well.
+**Technology** - duolingo, Jefit, yousician apps. 
+**Features**- going at your own pace, streaks, run your own shows, guides you through, 
+**Streaks** - rush of dopamine, you feel you are doing well.
 
 I don’t like being new, I like being the pro and showing off and impressing people. 
 
-Learning process - similar across different things, you have no idea at the start, you get physically sore for guitar and gym. Mentally, you make a lot of progress quickly, first couple weeks, you get super into it, the honeymoon period (beginner gains). Make tons of progress. Then your progress slows, third/fourth week, you plateau and then you skip days and then it goes to shit, then you stop doing it forever. (long feedback loop, if you saw a noticeable gain in muscle every time you do gym, you wouldn't stop.)
+**Learning process** - similar across different things, you have no idea at the start, you get physically sore for guitar and gym. Mentally, you make a lot of progress quickly, first couple weeks, you get super into it, the honeymoon period (beginner gains). Make tons of progress. Then your progress slows, third/fourth week, you plateau and then you skip days and then it goes to shit, then you stop doing it forever. (long feedback loop, if you saw a noticeable gain in muscle every time you do gym, you wouldn't stop.)
 
-Difficulties - Old habits, getting busy, plateauing, 
+**Difficulties** - Old habits, getting busy, plateauing, 
 Overcoming difficulties process - during unis, partake less in hobbies, when uni is over, I will have more time to do it and I will pick it up again, however I like going to the gym so I don't need to be motivated to go to it. (Just being interested in it)
 
-Joining a club - doing it with mates is also really fun, share progress and compete, have someone to do it with would be nice. 
+**Joining a club** - doing it with mates is also really fun, share progress and compete, have someone to do it with would be nice. 
 
 
 
