@@ -8,9 +8,35 @@ Each day we ask the user to post a journal containing a 15 minute sketch with so
 
 ## Participant Responses
 
-**Notes Taken During Interviews**
+### Interview Questions
 
-Participant 1 (Newcomer):
+**General Questions**
+1.	Would this system be helpful for new hobbyists to learn effectively? Why or why not?
+2.	Would this system encourage users to give helpful feedback to other users in the same group? Why or why not?
+3.	How do you feel about the change to the rules at the middle of the activity? 
+4.	Which system do you believe is more helpful for the learning experience?
+
+**Training self-discipline**
+
+5.	How effective is the system on encouraging users to participate consistently?
+
+**Sense of Progress**
+
+6.	How do you feel about documenting your own learn process?
+7.	How do you feel when you compare what you did first day compare to what you did last day?
+
+**Solving Learning Problems / Sense of Community**
+
+8.	What is on your mind when you provide feedback to others?
+9.	How does getting feedback from others improve your learning process or solve any problems you face?
+10.	What is your opinion on the learning community as a whole?
+
+
+
+
+### Notes Taken During Interviews
+
+**Participant 1 (Newcomer):**
 1. It’s very good to have constructive feedback. A good step for people to learn skills. Having people to encourage others. Good to constantly get more practice. If people are encouraging you to continue your hobby, it makes you more excited
 2. Motivated to give more feedback from learning map. Definitely good to give feedback to stuff people worked on. They would not now where to improve or where to focus on.
 3. The second ruleset is better at encouraging interaction. It pushes people to draw and give feedback. The first ruleset gets points from just good drawing or good feedback. The second ruleset requires you to draw to get points, while giving feedback also gets points.
@@ -23,7 +49,7 @@ Participant 1 (Newcomer):
 10. A really good idea, but not doing it in a large scale. Due to the number of members and the size of the map. A pretty good and enjoyable, everyone’s different level of art. Very fun. 
 
 
-Participant 2 (Experienced User):
+**Participant 2 (Experienced User):**
 1. It was good, pretty daunting to start getting better. A time limit and a requirement are great for starting out.
 2. It encourage people to leave feedback, as for the feedback, it depends on user skill level. Require experienced users. Feedback struggles when only inexperienced users.
 3. The second rule set encourages more competition. A good way to encourage more activity, however it would be disheartening and punishes inactivity. 
