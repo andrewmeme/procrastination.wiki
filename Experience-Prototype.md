@@ -6,9 +6,7 @@ To understand how real users would feel about participating in the learning grou
 
 Each day we ask the user to post a journal containing a 15 minute sketch with some description about it. Other participants can then give feedback to those entries. When a participant believe an entry demonstrates the author put effort into their practice or if the feedback is helpful advice, they can upvote them.
 
-## Participant Responses
-
-### Interview Questions
+## Interview Questions
 
 **General Questions**
 1.	Would this system be helpful for new hobbyists to learn effectively? Why or why not?
@@ -32,9 +30,7 @@ Each day we ask the user to post a journal containing a 15 minute sketch with so
 10.	What is your opinion on the learning community as a whole?
 
 
-
-
-### Notes Taken During Interviews
+## Participant Responses
 
 **Participant 1 (Newcomer):**
 1. It’s very good to have constructive feedback. A good step for people to learn skills. Having people to encourage others. Good to constantly get more practice. If people are encouraging you to continue your hobby, it makes you more excited
