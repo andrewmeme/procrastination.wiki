@@ -1,4 +1,5 @@
 Welcome to the procrastination wiki!
+________Summary_________
 
 # Prototype and Instructions to deploy
 
@@ -7,3 +8,9 @@ Welcome to the procrastination wiki!
 ## Poster
 
 ## Information Sheet
+
+
+# Process
+LINK TO PROCESS
+
+# Who did what
