@@ -50,16 +50,23 @@ During this activity, we were able to make some great observations on how the us
 In addition to this, the interviews also provided insights on ______ (raw interview data link). 
 
 
-
-IMGS of maps
-
 * Ancient Meme - Red
 * Andy V - Green
 * Momomeep - Pink
 * PixieBubbles - Purple
 * Xiii - Blue
 * Master piece - Orange
+![Map Day 1](![](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png))
+Map Day 1
 
+![Map Day 1](![](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png))
+Map Day 2
+
+![Map Day 1](![](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png))
+Map Day 3
+
+![Map Day 1](![](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png))
+Map Day 4
 
 Overall, this activity was able to reinforce our research and hypothesises (on the design areas that could not be researched on). 
 
