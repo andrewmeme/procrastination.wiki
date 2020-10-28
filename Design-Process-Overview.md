@@ -17,23 +17,23 @@ After we had an idea of what kind of system we were making and the features that
 
 ![Flow Diagram](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Flow%20Diagram.png)
 
-**Flow Diagram**
-
 This flow diagram was developed to give us a rough idea on the pages we needed and the way we wanted to display our system. After this, low fidelity paper prototyping was done, due to the constraints presented with COVID-19, we ended up doing this on miro, showing the pictures off and guiding our participants through the process.
 
 ### Paper prototyping
 
-After an initial design process to design the site’s layout, a slightly higher fidelity version of the prototype was created and was the one we used to conduct our initial prototyping. The goal of this prototyping phase was to firstly, testing the user interface 
+After an initial design process to design the site’s layout, a slightly higher fidelity version of the prototype was created and was the one we used to conduct our initial prototyping. The goal of this prototyping phase was to test the user interface that was made, but also the features of the product itself and how the current features were contributing to improving their learning process or motivating them to continue their learning of different tasks.
 
-![Paper Prototyping](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Paper%20Prototyping.PNG)
+[Miro Board of Paper Prototyping](https://miro.com/app/board/o9J_kldeMxk=/)
 
 Paper Prototyping
 
-![Higher Fidelity Paper Prototype](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Paper%20Prototyping%20v2.PNG)
+![Paper Prototyping](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Paper%20Prototyping.PNG)
 
 Higher Fidelity Paper Prototype
 
-The results of our prototyping showcased quite a few things (refer to page), but the key points that were stated were (Key points about interface)_. The users also (Points on new features, product goodness). 
+![Higher Fidelity Paper Prototype](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Paper%20Prototyping%20v2.PNG)
+
+The results of our prototyping showcased quite a few things (refer to page), but the key points that were stated were _(Key points about interface)_. The users also (Points on new features, product goodness). 
 
 After this, we would begin work on our final prototype, which would be used for the product showcase, this prototype would mostly follow the layout of the higher fidlelity prototype, however, only the pages key to the expereince would be produced (which we decided in a discussion) and some key changes based on the feedback recieved.
 
@@ -45,17 +45,17 @@ Experience prototyping was performed to gain better insight into how the differe
 
 The activity lasted 4 days and at the end of it, some participants were interviewed on different areas of the activity. Ideally, we would have ran the activity for longer to gain better data, but due to time constraints it would only last 4 days. Despite this constraint, the data we collected still provided some very helpful insights. 
 
-![User 1](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%201%20p1.PNG)
-
 User 1
 
-![User 2](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%202%20p1.PNG)
+![User 1](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%201%20p1.PNG)
 
 User 2
 
-![User 3](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%203%20p1.PNG)
+![User 2](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%202%20p1.PNG)
 
 User 3
+
+![User 3](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%203%20p1.PNG)
 
 One of the key things we wanted to test was the learning map, the usefulness of it and the logistics behind it, as it was an original component and not something that could be researched. To test the logistics, we would change the map rewarding system midway through, from ______ initially to _______. This would allow us to observe how users would use the system, see which they prefer and so we could end up with a system that would allow users to learn the best and keep them motivated to continue learning their skill and use the system.
 
@@ -68,21 +68,22 @@ It was found that (system A and B inisights and verdict).
 * Xiii - Blue
 * Master piece - Orange
 
-![Map Day 1](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png)
-
 Map Day 1
 
-![Map Day 2](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_2.png)
+![Map Day 1](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_1.png)
 
 Map Day 2
 
-![Map Day 3](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_3.png)
+![Map Day 2](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_2.png)
 
 Map Day 3
 
-![Map Day 4](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_4.png)
+![Map Day 3](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_3.png)
 
 Map Day 4 
+
+![Map Day 4](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_4.png)
+
 
 During this activity, we were able to make some great observations on how the users worked as a community. One of the most interesting ones was one particular member “momomeep”, who would end the activity with the largest land share by far, through active participation and feedback._interview thing from her_, which helps prove the usefulness of the learning map. However, as she was an experienced artist, she was more knowledgeable to 
 
