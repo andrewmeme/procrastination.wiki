@@ -57,9 +57,10 @@ User 3
 
 ![User 3](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/User%203%20p1.PNG)
 
-One of the key things we wanted to test was the learning map, the usefulness of it and the logistics behind it, as it was an original component and not something that could be researched. To test the logistics, we would change the map rewarding system midway through, from ______ initially to _______. This would allow us to observe how users would use the system, see which they prefer and so we could end up with a system that would allow users to learn the best and keep them motivated to continue learning their skill and use the system.
+One of the key things we wanted to test was the learning map, the usefulness of it and the logistics behind it, as it was an original component and not something that could be researched. To test the logistics, we would change the map rewarding system midway through, from one that gave land when posts hit an amount of upvotes initially to one that rewarded land to users that gave feedback and to the user that had their drawing critiqued. This would allow us to observe how users would use the system, see which they prefer and so we could end up with a system that would allow users to learn the best and keep them motivated to continue learning their skill and use the system.
 
-It was found that (system A and B inisights and verdict). 
+It was found that the first system generally encouraged users to post more but not give feedback, as it would not reward any land. As for the second system, while it did encourage users to give more feedback which is a key feature in enabling community building and student growth, it would also favour the more experienced users (in this case more experienced drawers), as the newcomers will have less knowledge on areas to critique or give feedback on. 
+Our final system will want to encourage both these things, so a combination of the systems will be implemented, although finding the perfect amount to give will still be a problem to solve. 
 
 * Ancient Meme - Red
 * Andy V - Green
@@ -85,9 +86,9 @@ Map Day 4
 ![Map Day 4](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Map_Day_4.png)
 
 
-During this activity, we were able to make some great observations on how the users worked as a community. One of the most interesting ones was one particular member “momomeep”, who would end the activity with the largest land share by far, through active participation and feedback._interview thing from her_, which helps prove the usefulness of the learning map. However, as she was an experienced artist, she was more knowledgeable to 
+During this activity, we were able to make some great observations on how the users worked as a community. One of the most interesting ones was one particular member “momomeep”, who would end the activity with the largest land share by far, through active participation and feedback. When asked about her motivation for her participation, she mentioned the map and wanting to conquer it all, which helped prove the usefulness of the learning map. She was also the source of the observation made on the second map system favoring more experienced users. 
 
-In addition to this, the interviews also provided insights on ______ (raw interview data link). 
+In addition to this, the interviews also provided insights on how the product met some of our design opportunities, the community aspect of the product and how it motivated users to continue drawing. ([Experience Prototype data](https://github.com/AncientMeme/procrastination/wiki/Experience-Prototype)). 
 
 
 Overall, this activity was able to reinforce our research and hypothesises (on the design areas that could not be researched on). 
