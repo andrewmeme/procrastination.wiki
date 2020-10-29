@@ -22,7 +22,7 @@ This prototype can be deployed remotely, to do so follow the instruction:
 [Design Process Overview](https://github.com/AncientMeme/procrastination/wiki/Design-Process-Overview)
 
 # Work Distribution
-* Poster - QuiWen Mu
+* Poster - Qui Wen Mu
 * Information Sheet - Kai Sum Yau
 * Wiki management - Xi Yan Edwin Zhu
 * Prototype - Chen-An Wang
