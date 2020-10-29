@@ -289,7 +289,9 @@ Appendix G - Interview 6 - Kai Sum Yau’s interview 2 key quotes
 11. I have not joined any guitar club. If I find it, I think I will join it.
 
 **Motivation:**
+
 **Sunk-cost effect:** Interviewee buys a guitar for learning. He does not want to waste the money. So, he does not give up.
+
 **Satisfaction:** Interviewee sets up a goal, that is not difficult. When he has a phased victory in a period, he feels learning is interesting.
 
 Appendix H - Interview 7 - Qiuwen’s interview 1 key quotes 
