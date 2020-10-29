@@ -1,5 +1,6 @@
 Welcome to the procrastination wiki!
-________Summary_________
+
+The problem space that this product intends to solve is infomrmal learning, the additional studies that students do outside of their course load and the problems that can arise for students from the unstructured and independently motivated nature of it. This Wiki will go through how to deploy it and our design process to how we got to this prototype design. 
 
 # Prototype and Instructions to deploy
 
@@ -21,3 +22,7 @@ This prototype can be deployed remotely, to do so follow the instruction:
 LINK TO PROCESS
 
 # Work Distribution
+* Poster - QuiWen Mu
+* Information Sheet - Kai Sum Yau
+* Wiki management - Xi Yan Edwin Zhu
+* Prototype - Chen-An Wang
