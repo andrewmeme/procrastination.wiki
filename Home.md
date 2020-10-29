@@ -14,9 +14,9 @@ This prototype can be deployed remotely, to do so follow the instruction:
 # Promotional Material
 
 ## Poster
-
+![Poster ](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Poster.jpg)
 ## Information Sheet
-
+![Information Sheet](https://github.com/AncientMeme/procrastination/blob/master/WikiImages/Information%20Sheet.jpg)
 
 # Process
 [Design Process Overview](https://github.com/AncientMeme/procrastination/wiki/Design-Process-Overview)
