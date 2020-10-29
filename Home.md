@@ -19,7 +19,7 @@ This prototype can be deployed remotely, to do so follow the instruction:
 
 
 # Process
-LINK TO PROCESS
+[Design Process Overview](https://github.com/AncientMeme/procrastination/wiki/Design-Process-Overview)
 
 # Work Distribution
 * Poster - QuiWen Mu
