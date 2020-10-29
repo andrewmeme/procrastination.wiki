@@ -250,16 +250,16 @@ Overcoming difficulties process - during unis, partake less in hobbies, when uni
 Appendix E - Interview 4 - Edwin’s interview 2 key quotes 
 Q1 - Learning time management, skateboarding, music, boxing (boxing club), budgeting
 
-Motivation - Knowing that I will probably need it in the future.
-Giving up - I tried to learn a few songs and different instruments, but I gave up as it was too difficult. I felt it was out of my ability and that I couldn't learn it. 
+**Motivation** - Knowing that I will probably need it in the future.
+**Giving up** - I tried to learn a few songs and different instruments, but I gave up as it was too difficult. I felt it was out of my ability and that I couldn't learn it. 
 
-Time management - I don't find time to do this learning, I don't do it intentionally, but when I do it in my free time. I don't think about my efficiency, I don't put a deadline on my goal, I do the things once or twice a week so I feel I will eventually reach my goal eventually.
+**Time management** - I don't find time to do this learning, I don't do it intentionally, but when I do it in my free time. I don't think about my efficiency, I don't put a deadline on my goal, I do the things once or twice a week so I feel I will eventually reach my goal eventually.
 
-Boxing motivation - it's a useful skill and learning what you can handle, could be useful if worse comes to worse, also the fitness aspect. I push myself to go by realizing that if I don't I will probably waste my time if I don't.
+**Boxing motivation** - it's a useful skill and learning what you can handle, could be useful if worse comes to worse, also the fitness aspect. I push myself to go by realizing that if I don't I will probably waste my time if I don't.
 
-Being a newcomer - I don’t like being a “noob”, but I think everyone is a bit embarrassed when they are one.
-Learning process - you don't know what you're doing at the start, a mentor shows you the ropes. Once you get that sorted, you may be able to teach others one day. 
-Self-learning - I Prefer learning by myself, I don't like people very much. (not everyone will be interested in the system). I would prefer to figure it out by myself than to have a guide or mentor, I would just watch a video about it.
+**Being a newcomer** - I don’t like being a “noob”, but I think everyone is a bit embarrassed when they are one.
+**Learning process** - you don't know what you're doing at the start, a mentor shows you the ropes. Once you get that sorted, you may be able to teach others one day. 
+**Self-learning** - I Prefer learning by myself, I don't like people very much. (not everyone will be interested in the system). I would prefer to figure it out by myself than to have a guide or mentor, I would just watch a video about it.
 
 
 Appendix F - Interview 5 - Kai Sum Yau’s interview 1 key quotes 
@@ -288,9 +288,9 @@ Appendix G - Interview 6 - Kai Sum Yau’s interview 2 key quotes
 10. No. I just follow the steps of the tutorials I found. Also, I set up a goal that is not difficult. I can do it easily. When I finish it, I will feel happy. It makes me work harder.
 11. I have not joined any guitar club. If I find it, I think I will join it.
 
-Motivation:
-Sunk-cost effect: Interviewee buys a guitar for learning. He does not want to waste the money. So, he does not give up.
-Satisfaction: Interviewee sets up a goal, that is not difficult. When he has a phased victory in a period, he feels learning is interesting.
+**Motivation:**
+**Sunk-cost effect:** Interviewee buys a guitar for learning. He does not want to waste the money. So, he does not give up.
+**Satisfaction:** Interviewee sets up a goal, that is not difficult. When he has a phased victory in a period, he feels learning is interesting.
 
 Appendix H - Interview 7 - Qiuwen’s interview 1 key quotes 
 Respondent: Liam from China studying in UQ
