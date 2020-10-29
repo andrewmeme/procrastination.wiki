@@ -7,6 +7,9 @@ We used these design opportunities to then design our concept, this would be cre
 
 We decided on these as they fit well with the design opportunities (motivation – journal/progress tracking, guidance – feedback and community, map – gamification/motivation).
 
+As a website application, the location of use of the product will be flexible and can be dictated by the user. Students are able to upload journal posts or critique others whenever they feel, whether they are night learners who like to do an hour of "informal learning" before bed or are practicing their skill out of home, as long as they have a device (laptop/smart phone) and internet, the website is ready and availible for use.
+
+
 
 ## Prototyping
 After we had an idea of what kind of system we were making and the features that the system would have, we were to begin prototyping, which began with creating a flow diagram shown below. 
@@ -36,19 +39,7 @@ After this, we would begin work on our final prototype, which would be used for 
 ### Location framework
 We used the location framework to ensure that the prototype would do the best it can to replicate the experience that we want to give.
 The location framework that was used was by Lorna Macdonald.
-
-As a website application, the location of use of the product is flexible and can be dictated by the user.
-
-Motivation - The user will want to use it to find communities and to improve at their skills.
-
-Inspiration - Stackoverflow, skillshare, youtube,
-
-Site - Website application, can be deployed anywhere, with the lmitation of the internet 
-
-People - primarlly university students
-
-Resources - programming expereince, coding softwares
-
+([Core Experience and location framework](https://docs.google.com/document/d/1GHbDJniygYhaO9rsjKSNaKNX4kAYpxWSCgUlmh28h1A/edit?usp=sharing))
 
 ### Experience prototyping
 
