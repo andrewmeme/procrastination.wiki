@@ -4,7 +4,9 @@ Experience prototyping is necessary for evaluating the experience we are trying 
 ## Process
 To understand how real users would feel about participating in the learning groups we have designed, we invited potential users to undertake a 4 day activity. 
 
-Each day we ask the user to post a journal containing a 15 minute sketch with some description about it. Other participants can then give feedback to those entries. When a participant believe an entry demonstrates the author put effort into their practice or if the feedback is helpful advice, they can upvote them.
+Each day we ask the user to post a journal containing a 15 minute sketch with some description about it. Other participants can then give feedback to those entries. When a participant believe an entry demonstrates the author put effort into their practice or if the feedback is helpful advice, they can upvote them. Every night at 12:00AM learning map would be change to reflect the upvotes that happened during the same day.
+
+After the event is finished, we invited some of the participants to answer our interview questions so we can know if they got the experience we are trying to provide. We also made sure to consider different types of users, so we included one experienced artist and another who just started drawing during the activity. By interviewing them, we can get different perspective on the potential users and their concerns.
 
 ## Interview Questions
 
